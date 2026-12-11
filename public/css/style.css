@@ -1,0 +1,326 @@
+/* Custom styles for Md Abu Faisal portfolio */
+
+:root {
+  --dark-green: #04261c;
+  --main-green: #053326;
+  --hover-green: #047857;
+  --gold: #d69e36;
+  --gold-light: #e2ae4b;
+  --cream-bg: #fafaf7;
+  --soft-bg: #f2f5f1;
+  --text-dark: #14221c;
+  --text-muted: #52615a;
+  --border-gray: #e2e6e0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--cream-bg);
+  color: var(--text-dark);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .heading-font {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.text-green {
+  color: var(--main-green);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.bg-cream {
+  background-color: var(--cream-bg);
+}
+
+.bg-soft {
+  background-color: var(--soft-bg);
+}
+
+/* Navbar */
+.main-navbar {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-gray);
+}
+
+.main-navbar .navbar-brand {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  color: var(--main-green);
+  font-size: 1.2rem;
+}
+
+.main-navbar .nav-link {
+  color: #3f4f48;
+  font-weight: 500;
+  font-size: 0.92rem;
+  transition: color 0.18s ease;
+}
+
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link:focus {
+  color: var(--hover-green);
+}
+
+/* Buttons */
+.btn-green {
+  background-color: var(--main-green);
+  color: #ffffff;
+  border: 1px solid var(--main-green);
+  font-weight: 600;
+  transition: background-color 0.18s ease;
+}
+
+.btn-green:hover {
+  background-color: var(--hover-green);
+  border-color: var(--hover-green);
+  color: #ffffff;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: #102019;
+  border: 1px solid var(--gold);
+  font-weight: 600;
+  transition: background-color 0.18s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-light);
+  border-color: var(--gold-light);
+  color: #102019;
+}
+
+.btn-light-outline {
+  border: 1px solid rgba(167, 243, 208, 0.45);
+  color: #f8faf9;
+  font-weight: 500;
+}
+
+.btn-light-outline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background-color: var(--main-green);
+  color: #fafaf7;
+}
+
+.hero-line {
+  border-bottom: 1px solid rgba(167, 243, 208, 0.2);
+}
+
+.hero-sub {
+  font-size: 0.85rem;
+  color: #a7f3d0;
+  letter-spacing: 0.02em;
+}
+
+.hero-heading {
+  font-size: clamp(2.15rem, 4.2vw, 3.5rem);
+  line-height: 1.12;
+  font-weight: 600;
+}
+
+.profile-box {
+  border: 1px solid rgba(167, 243, 208, 0.28);
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #032219;
+}
+
+.profile-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.profile-info {
+  padding: 0.9rem 1.1rem;
+  background-color: #032219;
+  border-top: 1px solid rgba(167, 243, 208, 0.18);
+}
+
+.social-link {
+  color: #d1fae5;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.18s ease;
+}
+
+.social-link:hover {
+  color: var(--gold);
+}
+
+.info-banner {
+  background-color: var(--gold);
+  color: #102019;
+  border-radius: 12px;
+}
+
+.info-label {
+  font-size: 0.78rem;
+  color: #273c32;
+  font-weight: 500;
+}
+
+/* Cards & Labels */
+.section-tag {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--hover-green);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.4rem;
+}
+
+.card-box {
+  background-color: #ffffff;
+  border: 1px solid var(--border-gray);
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(5, 51, 38, 0.06);
+}
+
+.cream-card {
+  background-color: var(--cream-bg);
+  border: 1px solid var(--border-gray);
+  border-radius: 12px;
+}
+
+.green-box {
+  background-color: var(--main-green);
+  color: #fafaf7;
+  border-radius: 12px;
+}
+
+/* Skill Bars */
+.skill-bar {
+  height: 5px;
+  background-color: #e4e8e2;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.skill-bar .progress-bar {
+  background-color: var(--main-green);
+}
+
+/* Projects & Slider */
+.slider-box {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-gray);
+  background-color: var(--main-green);
+}
+
+.carousel-slide-card {
+  min-height: 310px;
+  padding: 3.5rem 7rem 4.25rem;
+  background: linear-gradient(135deg, #053326 0%, #04261c 100%);
+  color: #fafaf7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 6.5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(167, 243, 208, 0.25);
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-size: 52% 52%;
+}
+
+header,
+section {
+  overflow-x: clip;
+}
+
+@media (max-width: 767.98px) {
+  .carousel-slide-card {
+    min-height: 270px;
+    padding: 2.5rem 4rem 3.75rem;
+  }
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 13%;
+  }
+  .profile-img {
+    height: 310px;
+  }
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--dark-green);
+  color: #cbd8d1;
+}
+
+.site-footer a {
+  color: #cbd8d1;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.site-footer a:hover {
+  color: var(--gold);
+}
+
+.social-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(167, 243, 208, 0.25);
+  border-radius: 8px;
+  color: #e6f2ec;
+}
+
+.social-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--gold);
+}
+
+/* Print styles for CV modal */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-resume,
+  #printable-resume * {
+    visibility: visible;
+  }
+  #printable-resume {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    color: #000000;
+    background: #ffffff;
+  }
+}
